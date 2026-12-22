@@ -629,4 +629,6 @@ function frame(now){const dt=Math.min(.05,(now-last)/1000);last=now;if(!paused&&
 addEventListener('resize',()=>{W=innerWidth;H=innerHeight;sizeCanvas();dirty=true});addEventListener('pointermove',e=>{if(e.pointerType==='touch'||reduce)return;pxT=(e.clientX/W-.5)*2;pyT=(e.clientY/H-.5)*2},{passive:true});sizeCanvas();requestAnimationFrame(frame);
 const observer=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('seen')}),{threshold:.15});document.querySelectorAll('.reveal').forEach(e=>observer.observe(e));
 document.addEventListener('keydown',e=>{if(e.key==='Escape')document.getElementById('modal').hidden=true});
-})();</script></body></html>
+})();</script><link rel="stylesheet" href="tema.css">
+<script src="ficha.js"></script>
+</body></html>
