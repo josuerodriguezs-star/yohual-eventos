@@ -95,3 +95,14 @@
 .buzon .botones{display:flex;gap:10px;justify-content:flex-end;margin-top:8px}
 :root:root:root .buzon button{border-radius:999px;padding:10px 20px}
 :root:root:root .buzon button[type=submit]{background:var(--yh-accent);color:var(--yh-on-accent);border-color:var(--yh-accent)}
+
+/* Reconocimientos */
+.logros{max-width:1400px;margin:48px auto 0;padding:0 5vw}
+.logros h2{font-size:28px;margin:0 0 18px}
+.logros .rejilla{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr))}
+.logros article{background:var(--yh-surface);border:1px solid var(--yh-line);border-radius:var(--yh-radius);overflow:hidden}
+.logros article div{padding:18px 20px}
+.logros img{display:block;width:100%;height:auto}
+.logros small{color:var(--yh-faint)}
+.logros h3{margin:6px 0 8px;font-size:19px}
+.logros p{margin:0 0 10px;font-size:14px;color:var(--yh-soft)}

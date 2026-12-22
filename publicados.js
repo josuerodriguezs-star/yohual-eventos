@@ -1,0 +1,12 @@
+// Muestra los reconocimientos y participaciones aprobados (publicados.json).
+(async () => {
+  const lista = await fetch('publicados.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : []).catch(() => []);
+  const pie = document.querySelector('footer');
+  if (!lista.length || !pie) return;
+  const nodo = (tag, props = {}, ...hijos) => { const n = Object.assign(document.createElement(tag), props); n.append(...hijos); return n; };
+  const tarjetas = [...lista].sort((a, b) => b.fecha.localeCompare(a.fecha)).map(p => nodo('article', {},
+    ...(p.imagen ? [nodo('img', { src: p.imagen, alt: p.titulo, loading: 'lazy' })] : []),
+    nodo('div', {}, nodo('small', { textContent: `${p.universidad} · ${p.fecha}` }), nodo('h3', { textContent: p.titulo }), nodo('p', { textContent: p.texto }),
+      ...(/^https:/.test(p.liga) ? [nodo('a', { href: p.liga, textContent: 'Leer la fuente ↗', target: '_blank', rel: 'noopener noreferrer' })] : []))));
+  pie.before(nodo('section', { className: 'logros', id: 'reconocimientos' }, nodo('h2', { textContent: 'Reconocimientos y participaciones' }), nodo('div', { className: 'rejilla' }, ...tarjetas)));
+})();
