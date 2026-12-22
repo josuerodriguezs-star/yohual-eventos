@@ -1,0 +1,71 @@
+/* Tema Yohual: negro, naranja y blanco. Se carga al final para mandar sobre los estilos previos. */
+@import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500&family=Inter:wght@400;500;600&display=swap');
+
+:root:root{
+  --yh-bg:#11100f; --yh-surface:#1a1917; --yh-raised:#23211e; --yh-text:#f7f4ee; --yh-soft:#c4bfb5; --yh-faint:#908b82;
+  --yh-accent:#e8773f; --yh-on-accent:#15100d; --yh-line:#33302b; --yh-radius:18px;
+  --yh-serif:'Source Serif 4',Georgia,serif; --yh-sans:'Inter',system-ui,sans-serif;
+  --void:var(--yh-bg); --star:var(--yh-text); --dust:var(--yh-soft); --faint:var(--yh-faint); --sol:var(--yh-accent);
+  --line:var(--yh-line); --paper:var(--yh-bg); --ink:var(--yh-text); --muted:var(--yh-soft); --green:var(--yh-accent);
+}
+:root:root[data-theme=light]{
+  --yh-bg:#faf8f4; --yh-surface:#ffffff; --yh-raised:#f2eee7; --yh-text:#181614; --yh-soft:#4f4a43; --yh-faint:#736d64;
+  --yh-accent:#b4501c; --yh-on-accent:#ffffff; --yh-line:#e4ded3;
+}
+
+/* Base: sirve para cualquier página de Yohual */
+:root:root:root body,:root:root:root #atlas{background:var(--yh-bg);color:var(--yh-text);font-family:var(--yh-sans)}
+:root:root:root #sky,:root:root:root .vignette{display:none}
+:root:root:root :is(h1,h2,h3){font-family:var(--yh-serif);font-weight:400;letter-spacing:-.015em;color:var(--yh-text)}
+:root:root:root a{color:var(--yh-accent)}
+:root:root:root :is(button,input,select){background:var(--yh-surface);color:var(--yh-text);border:1px solid var(--yh-line);border-radius:999px;font-family:var(--yh-sans)}
+:root:root:root button:hover{background:var(--yh-raised)}
+:root:root:root :is(button,a,input,select):focus-visible{outline:2px solid var(--yh-accent);outline-offset:3px}
+
+/* Calendario y tarjetas */
+:root:root:root header.top .eyebrow{color:var(--yh-accent)}
+:root:root:root header.top h1{font-size:clamp(38px,6vw,68px);line-height:1.08}
+:root:root:root .chips button[aria-pressed=true]{background:var(--yh-accent);color:var(--yh-on-accent);border-color:var(--yh-accent)}
+:root:root:root :is(.aw,.mon,.aw-box){background:var(--yh-surface);border:1px solid var(--yh-line);border-radius:var(--yh-radius);box-shadow:none}
+:root:root:root .aw{--c:var(--yh-accent)!important;transition:border-color .2s}
+:root:root:root .aw:hover{border-color:var(--yh-accent);transform:none}
+:root:root:root .aw.open{border-color:var(--yh-accent)}
+:root:root:root .aw-box{background:var(--yh-raised)}
+:root:root:root :is(.aw-head,.aw-head:hover){color:var(--yh-text)}
+:root:root:root :is(.aw-name,.mon h3){font-family:var(--yh-serif);font-weight:500}
+:root:root:root .aw-next{background:var(--yh-raised);border-color:transparent;border-radius:12px}
+:root:root:root .aw-pill,:root:root:root .kind{color:var(--yh-soft);border-color:var(--yh-line);background:transparent}
+:root:root:root .aw-pill.st-abierta{color:var(--yh-accent);border-color:var(--yh-accent)}
+:root:root:root .chip{background:color-mix(in srgb,var(--yh-accent) 16%,transparent);color:var(--yh-accent)}
+:root:root:root .chip.past{background:var(--yh-raised);color:var(--yh-faint)}
+:root:root:root .aw-actions .main{background:var(--yh-accent);color:var(--yh-on-accent)}
+:root:root:root .months :is(.mday,.pip,.mday.key){--c:var(--yh-accent)!important;--rc:var(--yh-accent)!important}
+:root:root:root button.mday{border:0;border-radius:10px;background:var(--yh-raised)}
+:root:root:root button.mday.key{background:color-mix(in srgb,var(--yh-accent) 30%,transparent)}
+:root:root:root .tl li.next:before,:root:root:root .tl li.now:before{background:var(--yh-accent);border-color:var(--yh-accent);box-shadow:0 0 0 4px color-mix(in srgb,var(--yh-accent) 22%,transparent)}
+
+/* Ajustes */
+:root:root:root .dpanel{background:var(--yh-surface);border-color:var(--yh-line);border-radius:var(--yh-radius);color:var(--yh-soft)}
+:root:root:root .mlegend span:last-child{display:none}
+:root:root:root .soon{background:var(--yh-surface);border-color:var(--yh-line);border-radius:var(--yh-radius);justify-content:center;column-gap:6px}
+@media(max-width:650px){:root:root:root header.top{padding-top:72px}:root:root:root header.top .eyebrow{letter-spacing:.14em}:root:root:root header.top h1{font-size:40px}}
+
+/* Ficha ampliada */
+.ficha{display:grid;gap:16px;margin-top:18px}
+.ficha .aw-box+.aw-box{margin-top:0}
+.ficha p{margin:0 0 12px;font-size:14px}
+.ficha .aviso{border-left:3px solid var(--yh-accent);padding:4px 0 4px 12px;color:var(--yh-text)}
+.ficha .fuente{margin:14px 0 0;font-size:12px;color:var(--yh-faint)}
+/* Botón principal de la ficha */
+.inscripcion{margin:4px 0 18px}
+:root:root:root .inscripcion .principal{display:block;text-align:center;background:var(--yh-accent);color:var(--yh-on-accent);border-radius:999px;padding:14px 22px;font-size:16px;font-weight:600;text-decoration:none}
+:root:root:root .inscripcion .fuente{margin:8px 0 0;text-align:center;font-size:12px;color:var(--yh-faint)}
+:root:root:root .inscripcion .fuente a{color:var(--yh-faint)}
+.inscripcion .marco{display:block;margin-top:12px}
+.marco{width:100%;height:75vh;min-height:480px;border:1px solid var(--yh-line);border-radius:12px;background:#fff}
+
+.visor{margin-top:12px}
+:root:root:root .visor .ir{display:block;text-align:center;border:1px solid var(--yh-accent);border-radius:999px;padding:11px 22px;margin-bottom:12px;font-weight:600;text-decoration:none}
+.captura{max-height:70vh;overflow:auto;border:1px solid var(--yh-line);border-radius:12px;background:#fff}
+.captura img{display:block;width:100%;height:auto}
+.visor .marco{margin-top:0}
