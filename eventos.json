@@ -1,0 +1,283 @@
+{
+ "meta": {
+  "updated": "2026-12-21",
+  "note": "Lista inicial, no exhaustiva. Edita y marca verified."
+ },
+ "sourceUrls": {
+  "1": "https://www.anahuac.mx/mexico/EscuelasyFacultades/educacion-y-humanidades/ciace/congreso-internacional-anahuac-de-calidad-educativa",
+  "2": "https://www.ufv.es/viii-congreso-razon-abierta/"
+ },
+ "awards": [
+  {
+   "id": 1,
+   "name": "CIACE · 4.º Congreso de Calidad Educativa",
+   "region": "Anáhuac México Norte",
+   "frequency": "Congreso",
+   "focus": "Investigación e intervención educativa",
+   "prize": "Público general anticipado $2,380 MXN; regular $2,780 MXN",
+   "winners": "Investigadores, profesores y estudiantes",
+   "publication": "",
+   "url": "https://live.eventtia.com/es/ciace2027",
+   "linkLabel": "Inscribirme",
+   "status": "Abierta",
+   "color": "#2f9e6e",
+   "verified": "2026-12-21",
+   "events": [
+    {
+     "date": "2027-01-15",
+     "label": "Fin de cuota anticipada",
+     "kind": "Cierre"
+    },
+    {
+     "date": "2027-03-02",
+     "label": "Congreso",
+     "kind": "Premiación",
+     "end": "2027-03-04"
+    }
+   ],
+   "categories": [],
+   "highlights": []
+  },
+  {
+   "id": 2,
+   "name": "VIII Congreso Razón Abierta",
+   "region": "UFV · España",
+   "frequency": "Congreso",
+   "focus": "Benedicto XVI y la universidad",
+   "prize": "Consultar en la inscripción",
+   "winners": "Académicos e investigadores",
+   "publication": "",
+   "url": "https://ufv.jotform.com/262502162911044",
+   "linkLabel": "Inscribirme",
+   "status": "Abierta",
+   "color": "#2458c4",
+   "verified": "2026-12-21",
+   "events": [
+    {
+     "date": "2027-03-26",
+     "label": "Cierre de comunicaciones",
+     "kind": "Cierre"
+    },
+    {
+     "date": "2027-06-14",
+     "label": "Congreso",
+     "kind": "Premiación",
+     "end": "2027-06-16"
+    }
+   ],
+   "categories": [],
+   "highlights": []
+  },
+  {
+   "id": 3,
+   "name": "IX Congreso Imagen y Reconocimiento",
+   "region": "UFV · España",
+   "frequency": "Congreso",
+   "focus": "Imágenes de salvación: cine, literatura y videojuegos",
+   "prize": "Consultar en la página",
+   "winners": "Investigadores, docentes y profesionales",
+   "publication": "",
+   "url": "https://www.ufv.es/ix-congreso-internacional-imagen-y-reconocimiento-imagenes-de-salvacion/",
+   "linkLabel": "Ver e inscribirme",
+   "status": "Abierta",
+   "color": "#2458c4",
+   "verified": "2026-12-21",
+   "events": [
+    {
+     "date": "2027-02-28",
+     "label": "Fin de inscripción y pago",
+     "kind": "Cierre"
+    },
+    {
+     "date": "2027-03-03",
+     "label": "Congreso",
+     "kind": "Premiación",
+     "end": "2027-03-05"
+    }
+   ],
+   "categories": [],
+   "highlights": []
+  },
+  {
+   "id": 4,
+   "name": "Jornada de Puertas Abiertas UFV",
+   "region": "UFV · España",
+   "frequency": "Admisiones",
+   "focus": "Futuros estudiantes",
+   "prize": "Consultar",
+   "winners": "Aspirantes",
+   "publication": "",
+   "url": "https://www.ufv.es/evento-jornada-de-puertas-abiertas/",
+   "linkLabel": "Ver evento",
+   "status": "Abierta",
+   "color": "#2458c4",
+   "verified": "2026-12-21",
+   "events": [
+    {
+     "date": "2027-01-30",
+     "label": "Jornada en Campus UFV",
+     "kind": "Premiación"
+    }
+   ],
+   "categories": [],
+   "highlights": []
+  },
+  {
+   "id": 5,
+   "name": "Curso Christianity and Culture",
+   "region": "Regina Apostolorum · Italia",
+   "frequency": "Curso",
+   "focus": "Cosmovisión católica; 5 ECTS",
+   "prize": "1.650 €",
+   "winners": "Directivos y profesores de la RIU (seleccionan los rectores)",
+   "publication": "",
+   "url": "https://www.upra.org/es/corsi/programma/christianity-and-culture/",
+   "linkLabel": "Ver e inscribirme",
+   "status": "Abierta",
+   "color": "#b4472e",
+   "verified": "2026-12-21",
+   "events": [
+    {
+     "date": "2027-06-30",
+     "label": "Cierre de inscripciones",
+     "kind": "Cierre"
+    },
+    {
+     "date": "2027-07-12",
+     "label": "Inicio del curso en Roma",
+     "kind": "Premiación"
+    }
+   ],
+   "categories": [],
+   "highlights": []
+  },
+  {
+   "id": 6,
+   "name": "Congreso Evidencias para el Aula (EPA)",
+   "region": "Finis Terrae · Chile",
+   "frequency": "Congreso",
+   "focus": "Prácticas, programas y políticas educativas en América Latina",
+   "prize": "Consultar en la inscripción",
+   "winners": "Investigadores y docentes",
+   "publication": "",
+   "url": "https://finis.cl/agenda/facultad-de-educacion-y-ciencias-sociales/congreso-evidencias-para-el-aula-epa-2027/",
+   "linkLabel": "Ver e inscribirme",
+   "status": "Abierta",
+   "color": "#8a4fbf",
+   "verified": "2026-12-21",
+   "events": [
+    {
+     "date": "2027-03-15",
+     "label": "Cierre de postulaciones",
+     "kind": "Cierre"
+    },
+    {
+     "date": "2027-05-15",
+     "label": "Resultados",
+     "kind": "Resultados"
+    },
+    {
+     "date": "2027-11-09",
+     "label": "Congreso",
+     "kind": "Premiación",
+     "end": "2027-11-10"
+    }
+   ],
+   "categories": [],
+   "highlights": []
+  },
+  {
+   "id": 7,
+   "name": "MUNAV 2027",
+   "region": "Anáhuac Veracruz · Xalapa",
+   "frequency": "Modelo de Naciones Unidas",
+   "focus": "Relaciones internacionales",
+   "prize": "Consultar",
+   "winners": "Estudiantes",
+   "publication": "",
+   "url": "https://www.anahuac.mx/veracruz/evento/save-the-date-munav-2027",
+   "linkLabel": "Ver evento",
+   "status": "Por verificar",
+   "color": "#2f9e6e",
+   "verified": "2026-12-21",
+   "events": [
+    {
+     "date": "2027-03-18",
+     "label": "MUNAV",
+     "kind": "Premiación",
+     "end": "2027-03-19"
+    }
+   ],
+   "categories": [],
+   "highlights": []
+  },
+  {
+   "id": 8,
+   "name": "Visiting Professor 2027",
+   "region": "Instituto Juan Pablo II · México",
+   "frequency": "Programa académico",
+   "focus": "Matrimonio y familia",
+   "prize": "Consultar",
+   "winners": "Consultar",
+   "publication": "",
+   "url": "https://familia.anahuac.mx/visiting-professor-2027/",
+   "linkLabel": "Ver evento",
+   "status": "Por verificar",
+   "color": "#2f9e6e",
+   "verified": "2026-12-21",
+   "events": [
+    {
+     "date": "2027-02-08",
+     "label": "Visiting Professor en CDMX",
+     "kind": "Premiación",
+     "end": "2027-02-12"
+    }
+   ],
+   "categories": [],
+   "highlights": []
+  },
+  {
+   "id": 9,
+   "name": "BIU 2027",
+   "region": "Anáhuac México · Sur y Norte",
+   "frequency": "Actividad universitaria",
+   "focus": "Programa por publicar",
+   "prize": "Consultar",
+   "winners": "Consultar",
+   "publication": "",
+   "url": "https://www.anahuac.mx/mexico/eventos",
+   "linkLabel": "Ver agenda",
+   "status": "Por verificar",
+   "color": "#2f9e6e",
+   "verified": "2026-12-21",
+   "events": [
+    {
+     "date": "2027-01-07",
+     "label": "BIU 2027",
+     "kind": "Premiación",
+     "end": "2027-01-08"
+    }
+   ],
+   "categories": [],
+   "highlights": []
+  },
+  {
+   "id": 10,
+   "name": "CONPEHT 2027",
+   "region": "Anáhuac Cancún",
+   "frequency": "Congreso",
+   "focus": "Turismo, hotelería y gastronomía",
+   "prize": "Consultar",
+   "winners": "Consultar",
+   "publication": "",
+   "url": "https://cancun.anahuac.mx/conpeht-2027",
+   "linkLabel": "Ver evento",
+   "status": "Por verificar",
+   "color": "#2f9e6e",
+   "verified": "2026-12-21",
+   "events": [],
+   "categories": [],
+   "highlights": []
+  }
+ ]
+}

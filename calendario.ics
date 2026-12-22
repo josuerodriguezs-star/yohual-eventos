@@ -1,0 +1,267 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//yohual.com//Eventos RIU//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Eventos RIU
+X-WR-TIMEZONE:America/Mexico_City
+X-PUBLISHED-TTL:PT12H
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+BEGIN:VEVENT
+UID:1-0-2027-01-15@eventos.yohual.com
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:CIACE · 4.º Congreso de Calidad Educativa · Cierre
+DESCRIPTION:Fin de cuota anticipada\nhttps://live.eventtia.com/es/ciace202
+ 7
+URL:https://live.eventtia.com/es/ciace2027
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CIACE · 4.º Congreso de Calidad Educativa: cierre en 14 día(s)
+TRIGGER:-P13DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CIACE · 4.º Congreso de Calidad Educativa: cierre en 7 día(s)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CIACE · 4.º Congreso de Calidad Educativa: cierre en 1 día(s)
+TRIGGER:-P0DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1-1-2027-03-02@eventos.yohual.com
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270305
+SUMMARY:CIACE · 4.º Congreso de Calidad Educativa · Premiación
+DESCRIPTION:Congreso\nhttps://live.eventtia.com/es/ciace2027
+URL:https://live.eventtia.com/es/ciace2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2-0-2027-03-26@eventos.yohual.com
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:VIII Congreso Razón Abierta · Cierre
+DESCRIPTION:Cierre de comunicaciones\nhttps://ufv.jotform.com/262502162911
+ 044
+URL:https://ufv.jotform.com/262502162911044
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:VIII Congreso Razón Abierta: cierre en 14 día(s)
+TRIGGER:-P13DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:VIII Congreso Razón Abierta: cierre en 7 día(s)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:VIII Congreso Razón Abierta: cierre en 1 día(s)
+TRIGGER:-P0DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2-1-2027-06-14@eventos.yohual.com
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270617
+SUMMARY:VIII Congreso Razón Abierta · Premiación
+DESCRIPTION:Congreso\nhttps://ufv.jotform.com/262502162911044
+URL:https://ufv.jotform.com/262502162911044
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3-0-2027-02-28@eventos.yohual.com
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:IX Congreso Imagen y Reconocimiento · Cierre
+DESCRIPTION:Fin de inscripción y pago\nhttps://www.ufv.es/ix-congreso-inte
+ rnacional-imagen-y-reconocimiento-imagenes-de-salvacion/
+URL:https://www.ufv.es/ix-congreso-internacional-imagen-y-reconocimiento-i
+ magenes-de-salvacion/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IX Congreso Imagen y Reconocimiento: cierre en 14 día(s)
+TRIGGER:-P13DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IX Congreso Imagen y Reconocimiento: cierre en 7 día(s)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:IX Congreso Imagen y Reconocimiento: cierre en 1 día(s)
+TRIGGER:-P0DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3-1-2027-03-03@eventos.yohual.com
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270306
+SUMMARY:IX Congreso Imagen y Reconocimiento · Premiación
+DESCRIPTION:Congreso\nhttps://www.ufv.es/ix-congreso-internacional-imagen-
+ y-reconocimiento-imagenes-de-salvacion/
+URL:https://www.ufv.es/ix-congreso-internacional-imagen-y-reconocimiento-i
+ magenes-de-salvacion/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4-0-2027-01-30@eventos.yohual.com
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Jornada de Puertas Abiertas UFV · Premiación
+DESCRIPTION:Jornada en Campus UFV\nhttps://www.ufv.es/evento-jornada-de-pu
+ ertas-abiertas/
+URL:https://www.ufv.es/evento-jornada-de-puertas-abiertas/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5-0-2027-06-30@eventos.yohual.com
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Curso Christianity and Culture · Cierre
+DESCRIPTION:Cierre de inscripciones\nhttps://www.upra.org/es/corsi/program
+ ma/christianity-and-culture/
+URL:https://www.upra.org/es/corsi/programma/christianity-and-culture/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Curso Christianity and Culture: cierre en 14 día(s)
+TRIGGER:-P13DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Curso Christianity and Culture: cierre en 7 día(s)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Curso Christianity and Culture: cierre en 1 día(s)
+TRIGGER:-P0DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5-1-2027-07-12@eventos.yohual.com
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270713
+SUMMARY:Curso Christianity and Culture · Premiación
+DESCRIPTION:Inicio del curso en Roma\nhttps://www.upra.org/es/corsi/progra
+ mma/christianity-and-culture/
+URL:https://www.upra.org/es/corsi/programma/christianity-and-culture/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6-0-2027-03-15@eventos.yohual.com
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Congreso Evidencias para el Aula (EPA) · Cierre
+DESCRIPTION:Cierre de postulaciones\nhttps://finis.cl/agenda/facultad-de-e
+ ducacion-y-ciencias-sociales/congreso-evidencias-para-el-aula-epa-2027/
+URL:https://finis.cl/agenda/facultad-de-educacion-y-ciencias-sociales/cong
+ reso-evidencias-para-el-aula-epa-2027/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Congreso Evidencias para el Aula (EPA): cierre en 14 día(s)
+TRIGGER:-P13DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Congreso Evidencias para el Aula (EPA): cierre en 7 día(s)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Congreso Evidencias para el Aula (EPA): cierre en 1 día(s)
+TRIGGER:-P0DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6-1-2027-05-15@eventos.yohual.com
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Congreso Evidencias para el Aula (EPA) · Resultados
+DESCRIPTION:Resultados\nhttps://finis.cl/agenda/facultad-de-educacion-y-ci
+ encias-sociales/congreso-evidencias-para-el-aula-epa-2027/
+URL:https://finis.cl/agenda/facultad-de-educacion-y-ciencias-sociales/cong
+ reso-evidencias-para-el-aula-epa-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6-2-2027-11-09@eventos.yohual.com
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271111
+SUMMARY:Congreso Evidencias para el Aula (EPA) · Premiación
+DESCRIPTION:Congreso\nhttps://finis.cl/agenda/facultad-de-educacion-y-cien
+ cias-sociales/congreso-evidencias-para-el-aula-epa-2027/
+URL:https://finis.cl/agenda/facultad-de-educacion-y-ciencias-sociales/cong
+ reso-evidencias-para-el-aula-epa-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7-0-2027-03-18@eventos.yohual.com
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270320
+SUMMARY:MUNAV 2027 · Premiación
+DESCRIPTION:MUNAV\nhttps://www.anahuac.mx/veracruz/evento/save-the-date-mu
+ nav-2027
+URL:https://www.anahuac.mx/veracruz/evento/save-the-date-munav-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8-0-2027-02-08@eventos.yohual.com
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270213
+SUMMARY:Visiting Professor 2027 · Premiación
+DESCRIPTION:Visiting Professor en CDMX\nhttps://familia.anahuac.mx/visitin
+ g-professor-2027/
+URL:https://familia.anahuac.mx/visiting-professor-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9-0-2027-01-07@eventos.yohual.com
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270109
+SUMMARY:BIU 2027 · Premiación
+DESCRIPTION:BIU 2027\nhttps://www.anahuac.mx/mexico/eventos
+URL:https://www.anahuac.mx/mexico/eventos
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:revision-mensual@eventos.yohual.com
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+RRULE:FREQ=MONTHLY;BYMONTHDAY=1
+SUMMARY:Revisar calendario EdTech
+DESCRIPTION:Repasa las fichas sin verificar y los avisos del mes.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Revisar calendario EdTech
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
