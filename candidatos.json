@@ -1,1 +1,404 @@
-[]
+[
+ {
+  "campus": "Anáhuac Mayab",
+  "url": "https://merida.anahuac.mx/biu?hsLang=es-mx",
+  "titulo": "Ir al evento",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "Anáhuac Mayab",
+  "url": "https://merida.anahuac.mx/eventos/catedra-gastronomia-libro?hsLang=es-mx",
+  "titulo": "Ir al evento",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "Anáhuac Mayab",
+  "url": "https://merida.anahuac.mx/eventos/anahuac-business-network?hsLang=es-mx",
+  "titulo": "Ir al evento",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "Anáhuac Mayab",
+  "url": "https://merida.anahuac.mx/carrera-anahuac?hsLang=es-mx",
+  "titulo": "Ir al evento",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "Anáhuac Mayab",
+  "url": "https://merida.anahuac.mx/congreso-bioetica?hsLang=es-mx",
+  "titulo": "Regístrate",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "Anáhuac Mayab",
+  "url": "https://merida.anahuac.mx/eventos/internacional-libro?hsLang=es-mx",
+  "titulo": "Conoce más",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "Anáhuac Veracruz",
+  "url": "https://www.anahuac.mx/veracruz/evento/servicio-social-convocatoria-para-alumnos-xalapa-enero-2027",
+  "titulo": "Ir a la página del evento Servicio Social: Convocatoria para Alumnos",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "Anáhuac Veracruz",
+  "url": "https://www.anahuac.mx/veracruz/evento/reto-heart-of-a-lion-diciembre-2026",
+  "titulo": "Ir a la página del evento Reto Heart of a Lion",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "Anáhuac Veracruz",
+  "url": "https://www.anahuac.mx/veracruz/evento/experiencias-internacionales-sesiones-informativas-octubre-2026",
+  "titulo": "Ir a la página del evento Agenda de Sesiones: Oficina Internacional",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "Anáhuac Veracruz",
+  "url": "https://www.anahuac.mx/veracruz/evento/semana-de-ingenieria-2026",
+  "titulo": "Ir a la página del evento Semana de Ingeniería 2026",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "Anáhuac Veracruz",
+  "url": "https://www.anahuac.mx/veracruz/evento/voluntariado-en-mundo-imayina-noviembre-2026",
+  "titulo": "Ir a la página del evento Voluntariado en Mundo Imáyina",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "Anáhuac Veracruz",
+  "url": "https://www.anahuac.mx/veracruz/evento/faith-fest-noviembre-2026",
+  "titulo": "Ir a la página del evento Faith Fest",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "Anáhuac Veracruz",
+  "url": "https://www.anahuac.mx/veracruz/evento/tedx-anahuac-veracruz-2027-tu-voz-puede-cambiarlo-todo",
+  "titulo": "Ir a la página del evento TEDx 2027: Tu Voz Puede Cambiarlo Todo",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "Anáhuac Veracruz",
+  "url": "https://www.anahuac.mx/veracruz/evento/ingenious-fest-xalapa-2026",
+  "titulo": "Ir a la página del evento INGENIOUS FEST 2026",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "Anáhuac Veracruz",
+  "url": "https://www.anahuac.mx/veracruz/evento/curso-de-preparacion-para-los-sacramentos-agosto-2026",
+  "titulo": "Ir a la página del evento Curso de Preparación para Sacramentos",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "Anáhuac Veracruz",
+  "url": "https://www.anahuac.mx/veracruz/evento/una-navidad-para-compartir-2026",
+  "titulo": "Ir a la página del evento Una Navidad Para Compartir",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "Anáhuac Veracruz",
+  "url": "https://www.anahuac.mx/veracruz/evento/leoncitos-en-fuga-cascadas-2026",
+  "titulo": "Ir a la página del evento Leoncitos en Fuga: Cascadas",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "Anáhuac Veracruz",
+  "url": "https://www.anahuac.mx/veracruz/evento/hilos-de-fe-elaboracion-de-rosarios-xalapa-octubre-2026",
+  "titulo": "Ir a la página del evento Hilos de Fe: Elaboración de Rosarios",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "Anáhuac Veracruz",
+  "url": "https://www.anahuac.mx/veracruz/evento/rosario-universitario-xalapa-octubre-2026",
+  "titulo": "Ir a la página del evento Rosario Universitario",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "Anáhuac Veracruz",
+  "url": "https://www.anahuac.mx/veracruz/evento/road2work-2026-tu-talento-tiene-destino",
+  "titulo": "Ir a la página del evento Road2Work: Tu Talento Tiene Destino",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "Anáhuac Veracruz",
+  "url": "https://www.anahuac.mx/veracruz/evento/el-poder-de-tu-imagen",
+  "titulo": "Ir a la página del evento El Poder de tu Imagen: Masterclass",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "Anáhuac Veracruz",
+  "url": "https://www.anahuac.mx/veracruz/evento/cortos-en-corto-12a-edicion",
+  "titulo": "Ir a la página del evento Cortos en Corto 12.a Edición",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "Anáhuac Veracruz",
+  "url": "https://www.anahuac.mx/veracruz/evento/sushi-foraneos-octubre-2026",
+  "titulo": "Ir a la página del evento Un Rollo Entre Foráneos",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "Anáhuac Veracruz",
+  "url": "https://www.anahuac.mx/veracruz/evento/lion-run-series-2026-carrera-de-egresados",
+  "titulo": "Ir a la página del evento Lion Run Series: El Líder Vuelve a Casa",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "Anáhuac Veracruz",
+  "url": "https://www.anahuac.mx/veracruz/evento/semana-asua-xalapa-octubre-2026",
+  "titulo": "Ir a la página del evento Semana ASUA",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "Anáhuac Veracruz",
+  "url": "https://www.anahuac.mx/veracruz/evento/4to-concurso-de-carteles-de-investigacion-2026",
+  "titulo": "Ir a la página del evento 4.to Concurso de Carteles de Investigación",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "Anáhuac Veracruz",
+  "url": "https://www.anahuac.mx/veracruz/evento/trenzaton-octubre-xalapa-2026",
+  "titulo": "Ir a la página del evento Trenzatón 2026",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "Anáhuac Veracruz",
+  "url": "https://www.anahuac.mx/veracruz/evento/misa-de-fieles-difuntos-xalapa-2026",
+  "titulo": "Ir a la página del evento Misa de Fieles Difuntos",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "Anáhuac Veracruz",
+  "url": "https://www.anahuac.mx/veracruz/evento/festejo-de-dia-de-muertos-xalapa-2026",
+  "titulo": "Ir a la página del evento Festejo de Día de Muertos",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "Anáhuac Veracruz",
+  "url": "https://www.anahuac.mx/veracruz/evento/reto-heart-of-a-lion-xalapa-octubre-2026",
+  "titulo": "Ir a la página del evento Reto León: Oramos por Todos, Oramos Unidos",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "Anáhuac Veracruz",
+  "url": "https://www.anahuac.mx/veracruz/evento/disney-international-college-program-verano-2027",
+  "titulo": "Ir a la página del evento Disney International College Program: Verano 2027",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "Anáhuac Veracruz",
+  "url": "https://www.anahuac.mx/veracruz/evento/brigadas-medicas-con-proposito-2026",
+  "titulo": "Ir a la página del evento Brigadas Médicas con Propósito",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "Anáhuac Veracruz",
+  "url": "https://www.anahuac.mx/veracruz/evento/nutri-salud-integral-septiembre-2026",
+  "titulo": "Ir a la página del evento NUTRI+",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "Anáhuac Veracruz",
+  "url": "https://www.anahuac.mx/veracruz/evento/viaje-de-emprendimiento-a-san-francisco",
+  "titulo": "Ir a la página del evento Viaje de Emprendimiento a San Francisco",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "Anáhuac Veracruz",
+  "url": "https://www.anahuac.mx/veracruz/evento/viva-anahuac-xalapa-2026",
+  "titulo": "Ir a la página del evento Viva Anáhuac",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "Anáhuac Veracruz",
+  "url": "https://www.anahuac.mx/veracruz/evento/segundo-simulacro-2026",
+  "titulo": "Ir a la página del evento Segundo Simulacro 2026",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "Anáhuac Veracruz",
+  "url": "https://www.anahuac.mx/veracruz/evento/asua-verde-septiembre-2026",
+  "titulo": "Ir a la página del evento ASUA Verde: Un Liderazgo para Servir",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "Anáhuac Veracruz",
+  "url": "https://www.anahuac.mx/veracruz/evento/sesion-informativa-eu-business-school-septiembre-2026",
+  "titulo": "Ir a la página del evento EU Business School: Sesión Informativa",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "Anáhuac Veracruz",
+  "url": "https://www.anahuac.mx/veracruz/evento/leoncitos-en-fuga-callejoneando-en-xalapa-adefa-2026",
+  "titulo": "Ir a la página del evento Leoncitos en Fuga: Callejoneando en Xalapa",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "Anáhuac Veracruz",
+  "url": "https://www.anahuac.mx/veracruz/evento/reto-heart-of-a-lion-xalapa-septiembre-2026",
+  "titulo": "Ir a la página del evento Reto León: Oramos por Todos, Oramos Unidos",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "Anáhuac Veracruz",
+  "url": "https://www.anahuac.mx/veracruz/evento/semana-empresarial-portuaria-panama-2026",
+  "titulo": "Ir a la página del evento Semana Empresarial Portuaria Panamá",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "Anáhuac Veracruz",
+  "url": "https://www.anahuac.mx/veracruz/xalapa/eventos-pagina-dos",
+  "titulo": "eventos anteriores &raquo;",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "Instituto Juan Pablo II",
+  "url": "https://familia.anahuac.mx/jornada-webinars-gratuito/",
+  "titulo": "Razón abierta: Diálogo entre filosofía, teología y ciencias Martes 15 de diciembre 19:00 hras. (CDMX)",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "Instituto Juan Pablo II",
+  "url": "https://familia.anahuac.mx/el-pontificio-instituto-teologico-juan-pablo-ii-participa-en-el-congreso-universidad-que-transforma-armonia-trabajo-familia-un-punto-de-encuentro-entre-el-lenguaje-del-desarrollo-y-la-do/",
+  "titulo": "El Pontificio Instituto Teológico Juan Pablo II participa en el Congreso «Universidad que Transforma»: armonía trabajo-familia, un punto de encuentro entre el l",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "Finis Terrae",
+  "url": "https://finis.cl/agenda/hoy/",
+  "titulo": "Día",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "Finis Terrae",
+  "url": "https://finis.cl/agenda/comunidad-finis-terrae/club-de-collage-2026-2027/",
+  "titulo": "Club de Collage 2026-2027",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "Finis Terrae",
+  "url": "https://finis.cl/agenda/facultad-de-artes/exposicion-trenes-italianos-en-chile/",
+  "titulo": "Exposición “Trenes Italianos en Chile”",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "Finis Terrae",
+  "url": "https://finis.cl/agenda/facultad-de-educacion-y-ciencias-sociales/taller-de-basico-a-avanzado-dominio-de-herramientas-digitales-claves-para-el-oficio-de-las-ciencias-sociales/",
+  "titulo": "Taller «De básico a avanzado: dominio de herramientas digitales claves para el oficio de las ciencias sociales»",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "Finis Terrae",
+  "url": "https://finis.cl/agenda/facultad-de-derecho/webinra-reforma-al-codigo-de-procedimiento-civil-alcances-tecnica-procesal-y-desafios/",
+  "titulo": "Webinar «Reforma al Código de Procedimiento Civil: alcances, técnica procesal y desafíos»",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "Finis Terrae",
+  "url": "https://finis.cl/agenda/facultad-de-educacion-y-ciencias-sociales/experiencia-intensiva-de-aprendizaje-magister-en-educacion/",
+  "titulo": "Experiencia Intensiva de Aprendizaje: Magíster en Educación",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "Finis Terrae",
+  "url": "https://finis.cl/agenda/compromiso-social/trabajos-de-verano-2027-lampa/",
+  "titulo": "Trabajos de Verano 2027: Lampa",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "Finis Terrae",
+  "url": "https://finis.cl/agenda/centro-de-innovacion-docente/actividades-de-formacion-docente-enero-2027/",
+  "titulo": "Actividades de formación docente: Enero 2027",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "Finis Terrae",
+  "url": "https://finis.cl/agenda/postgrado/conversatorio-del-laboratorio-al-libro-edicion-y-publicacion-artistica/",
+  "titulo": "Conversatorio. Del laboratorio al libro: edición y publicación artística",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "Finis Terrae",
+  "url": "https://finis.cl/agenda/postgrado-y-educacion-continua/conversatorio-judicializacion-modernizacion-y-desafios-del-empleo-publico/",
+  "titulo": "Conversatorio: Judicialización, modernización y desafíos del Empleo Público",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "Finis Terrae",
+  "url": "https://finis.cl/agenda/direccion-de-personas/jornada-hacia-una-cultura-de-cuidado-prevencion-del-suicidio-y-respuesta-inclusiva/",
+  "titulo": "Jornada «Hacia una Cultura de Cuidado: prevención del suicidio y respuesta inclusiva»",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "Finis Terrae",
+  "url": "https://finis.cl/agenda/postgrado-y-educacion-continua/conversatorio-el-espejo-roto-de-la-modernidad-pensar-la-naturaleza-desde-las-humanidades/",
+  "titulo": "Conversatorio. El espejo roto de la Modernidad: pensar la naturaleza desde las Humanidades",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "Finis Terrae",
+  "url": "https://finis.cl/agenda/alumni/25anosmedicinafinisterrae/",
+  "titulo": "Volvamos a encontrarnos: 25 años de Medicina Finis Terrae",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "UFV",
+  "url": "https://www.ufv.es/jornada-de-puertas-abiertas/",
+  "titulo": "Apúntate",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "UFV",
+  "url": "https://www.ufv.es/eventos/eventos-admisiones/",
+  "titulo": "Saber más",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "UFV",
+  "url": "https://www.ufv.es/la-i-jornada-madrilena-de-escuelas-de-terapia-familiar-reune-en-la-ufv-a-especialistas-en-traumaterapia-sistemica/",
+  "titulo": "FACULTAD DE EDUCACIÓN Y PSICOLOGÍA La I Jornada Madrileña de Escuelas de Terapia Familiar reúne en la UFV a especialistas en traumaterapia sistémica La Universi",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "UFV",
+  "url": "https://www.ufv.es/iii-congreso-internacional-de-educacion-en-liderazgo-liderazgo-y-caracter/",
+  "titulo": "Congresos III Congreso Internacional de Educación en Liderazgo: Liderazgo y Carácter 03-12-2026 - 04-12-2026 Universidad de Anáhuac, Puebla",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "UFV",
+  "url": "https://www.ufv.es/viii-congreso-razon-abierta/",
+  "titulo": "Congresos VIII Congreso Razón Abierta: Benedicto XVI y la universidad 14-06-2027 - 16-06-2027 Campus UFV",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "UFV",
+  "url": "https://www.ufv.es/supera-con-exito-los-examenes-19-01-2027/",
+  "titulo": "Eventos admisiones Supera Con Éxito Los Exámenes - (19/01/2027) 19-01-2027 Online",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "UFV",
+  "url": "https://www.ufv.es/taller-online-proyecta-tu-futuro-20-de-enero-online/",
+  "titulo": "Eventos admisiones Taller online Proyecta tu Futuro - 20 de enero online 20-01-2027 Online",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "UFV",
+  "url": "https://www.ufv.es/vive-en-madrid-vive-la-ufv/",
+  "titulo": "Eventos admisiones Vive en Madrid. Vive la UFV 21-01-2027 Online",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "UFV",
+  "url": "https://www.ufv.es/descubre-la-ufv-en-tenerife/",
+  "titulo": "Eventos admisiones Descubre la UFV en Tenerife 20-01-2027 HOTEL AC TENERIFE",
+  "visto": "2026-12-22"
+ },
+ {
+  "campus": "UFV",
+  "url": "https://www.ufv.es/descubre-la-ufv-en-las-palmas/",
+  "titulo": "Eventos admisiones Descubre la UFV en Las Palmas 21-01-2027 AC HOTEL GRAN CANARIA",
+  "visto": "2026-12-22"
+ }
+]

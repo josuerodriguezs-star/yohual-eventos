@@ -1,0 +1,158 @@
+{
+ "hashes": {
+  "https://live.eventtia.com/es/ciace2027": {
+   "hash": "f759a8a40e7a62df1562e88a5609eba1a0d73b7b3e4864e2cbeb13c92444c054",
+   "fechas": [],
+   "estados": [],
+   "since": "2026-12-22"
+  },
+  "https://www.anahuac.mx/mexico/EscuelasyFacultades/educacion-y-humanidades/ciace/congreso-internacional-anahuac-de-calidad-educativa": {
+   "hash": "2627a61c0185d157ac96aeff8fb9c0b4159dc14d5377471c85ab2b927c59c0f8",
+   "fechas": [
+    "02 de marzo",
+    "03 de agosto",
+    "03 de septiembre",
+    "11 de diciembre",
+    "15 de enero",
+    "16 de enero",
+    "18 de diciembre",
+    "18 de diciembre de 2026",
+    "18 de octubre",
+    "21 de septiembre",
+    "22 de febrero",
+    "30 de enero",
+    "4 de enero de 2027",
+    "4 de marzo 2027"
+   ],
+   "estados": [
+    "cierre"
+   ],
+   "since": "2026-12-22"
+  },
+  "https://ufv.jotform.com/262502162911044": {
+   "hash": "3e112bc79ebf2e77c6ee11f320a6d1ab8cc96505c3f71b6a0cd5162bd41ecf7b",
+   "fechas": [
+    "16 de junio de 2027",
+    "16 june 2027"
+   ],
+   "estados": [
+    "abierta",
+    "registration"
+   ],
+   "since": "2026-12-22"
+  },
+  "https://www.ufv.es/viii-congreso-razon-abierta/": {
+   "hash": "e97d94a6ce07968c7b466971eae2c189552545c6acd1e24221bc5250a45f8167",
+   "fechas": [
+    "10 de marzo de 2027",
+    "14 de junio",
+    "15 de junio",
+    "16 de junio",
+    "16 junio 2027",
+    "26 de marzo",
+    "26 de marzo de 2027",
+    "26/03/2027",
+    "30 de abril de 2027"
+   ],
+   "estados": [
+    "abierta"
+   ],
+   "since": "2026-12-22"
+  },
+  "https://www.ufv.es/ix-congreso-internacional-imagen-y-reconocimiento-imagenes-de-salvacion/": {
+   "hash": "f5d9b55ef007659e52d6a8b0923b245f8aafaf6daecc609b86f2d05ae91fd87b",
+   "fechas": [
+    "20 de diciembre de 2026",
+    "5 de marzo de 2027"
+   ],
+   "estados": [
+    "abierta"
+   ],
+   "since": "2026-12-22"
+  },
+  "https://www.ufv.es/evento-jornada-de-puertas-abiertas/": {
+   "hash": "f759a8a40e7a62df1562e88a5609eba1a0d73b7b3e4864e2cbeb13c92444c054",
+   "fechas": [],
+   "estados": [],
+   "since": "2026-12-22"
+  },
+  "https://www.upra.org/es/corsi/programma/christianity-and-culture/": {
+   "hash": "a4c1ed8ecc3fdf56b05f3a46356989ad1a801c9a0275509bd5dcefa31bb6c5b3",
+   "fechas": [
+    "12/07/2027",
+    "15/12/2026",
+    "30/06/2027"
+   ],
+   "estados": [],
+   "since": "2026-12-22"
+  },
+  "https://finis.cl/agenda/facultad-de-educacion-y-ciencias-sociales/congreso-evidencias-para-el-aula-epa-2027/": {
+   "hash": "7cffd1be24303465ad25eff1cf9def962e85e3eb145a8d096d3279f470903d8e",
+   "fechas": [
+    "1 noviembre 2026",
+    "10 de noviembre de 2027",
+    "10 noviembre 2027",
+    "15 marzo 2027",
+    "15 mayo 2027",
+    "29 de octubre",
+    "9 de noviembre de 2027",
+    "dic 14",
+    "diciembre 14, 2026",
+    "ene 4",
+    "enero 4, 2027"
+   ],
+   "estados": [
+    "cierre"
+   ],
+   "since": "2026-12-22"
+  },
+  "https://www.anahuac.mx/veracruz/evento/save-the-date-munav-2027": {
+   "hash": "2663d99f1c99551712c97829290d4bc5cee9f8bb2e3c85268fef8543a5eb9c78",
+   "fechas": [
+    "15 nov 2026",
+    "18 de marzo",
+    "19 de marzo",
+    "23 oct 2026"
+   ],
+   "estados": [],
+   "since": "2026-12-22"
+  },
+  "https://www.anahuac.mx/mexico/eventos": {
+   "hash": "965931900899d18657d29f32ce448a2303a9d602d66b1cc71ba8c602263b2542",
+   "fechas": [
+    "11 de febrero",
+    "14 de enero",
+    "15 de abril",
+    "25 de noviembre",
+    "26 de diciembre",
+    "3 de enero",
+    "7 de enero",
+    "8 de enero",
+    "abril 10"
+   ],
+   "estados": [],
+   "since": "2026-12-22"
+  },
+  "https://cancun.anahuac.mx/conpeht-2027": {
+   "hash": "f759a8a40e7a62df1562e88a5609eba1a0d73b7b3e4864e2cbeb13c92444c054",
+   "fechas": [],
+   "estados": [],
+   "since": "2026-12-22"
+  }
+ },
+ "sent": {},
+ "fails": {
+  "https://live.eventtia.com/es/ciace2027": 0,
+  "https://www.anahuac.mx/mexico/EscuelasyFacultades/educacion-y-humanidades/ciace/congreso-internacional-anahuac-de-calidad-educativa": 0,
+  "https://ufv.jotform.com/262502162911044": 0,
+  "https://www.ufv.es/viii-congreso-razon-abierta/": 0,
+  "https://www.ufv.es/ix-congreso-internacional-imagen-y-reconocimiento-imagenes-de-salvacion/": 0,
+  "https://www.ufv.es/evento-jornada-de-puertas-abiertas/": 0,
+  "https://www.upra.org/es/corsi/programma/christianity-and-culture/": 0,
+  "https://finis.cl/agenda/facultad-de-educacion-y-ciencias-sociales/congreso-evidencias-para-el-aula-epa-2027/": 0,
+  "https://www.anahuac.mx/veracruz/evento/save-the-date-munav-2027": 0,
+  "https://familia.anahuac.mx/visiting-professor-2027/": 1,
+  "https://www.anahuac.mx/mexico/eventos": 0,
+  "https://cancun.anahuac.mx/conpeht-2027": 0
+ }
+}
