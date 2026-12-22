@@ -1,0 +1,6 @@
+{
+  "name": "yohual-eventos",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "." },
+  "routes": [{ "pattern": "eventos.yohual.com", "custom_domain": true }]
+}
