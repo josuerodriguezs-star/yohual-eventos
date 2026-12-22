@@ -106,3 +106,4 @@
 .logros small{color:var(--yh-faint)}
 .logros h3{margin:6px 0 8px;font-size:19px}
 .logros p{margin:0 0 10px;font-size:14px;color:var(--yh-soft)}
+.logros article>a img{aspect-ratio:4/3;object-fit:cover;object-position:center 75%}
