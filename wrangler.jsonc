@@ -1,6 +1,8 @@
 {
   "name": "yohual-eventos",
   "compatibility_date": "2026-12-01",
-  "assets": { "directory": "." },
+  "main": "scripts/api.js",
+  "assets": { "directory": ".", "binding": "ASSETS" },
+  "ratelimits": [{ "name": "LIMITE", "namespace_id": "1001", "simple": { "limit": 3, "period": 60 } }],
   "routes": [{ "pattern": "eventos.yohual.com", "custom_domain": true }]
 }

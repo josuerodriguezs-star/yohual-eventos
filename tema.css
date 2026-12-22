@@ -69,3 +69,29 @@
 .captura{max-height:70vh;overflow:auto;border:1px solid var(--yh-line);border-radius:12px;background:#fff}
 .captura img{display:block;width:100%;height:auto}
 .visor .marco{margin-top:0}
+
+/* Las cabeceras de tarjeta son botones: no deben heredar la forma de píldora */
+:root:root:root .aw-head{border:0;border-radius:var(--yh-radius);background:transparent}
+
+/* Franja inferior */
+:root:root:root footer.pie{max-width:none;margin:56px 0 0;padding:28px 5vw 18px;background:var(--yh-surface);border:0;border-top:1px solid var(--yh-line);color:var(--yh-soft);text-align:left}
+.pie .franja{max-width:1400px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px}
+.pie h2{margin:0;font-size:22px;color:var(--yh-text)}
+.pie p{margin:4px 0 0;font-size:14px}
+.pie nav{display:flex;flex-wrap:wrap;gap:10px}
+:root:root:root .pie nav a,:root:root:root .pie nav button{border:1px solid var(--yh-accent);border-radius:999px;padding:10px 18px;font-size:14px;font-weight:600;text-decoration:none;background:transparent;color:var(--yh-accent)}
+:root:root:root .pie nav button.lleno{background:var(--yh-accent);color:var(--yh-on-accent)}
+.pie small{display:block;max-width:1400px;margin:18px auto 0;font-size:12px;color:var(--yh-faint)}
+
+/* Formulario de la comunidad */
+:root:root:root dialog.buzon{width:min(520px,94vw);max-height:90vh;padding:24px;background:var(--yh-surface);color:var(--yh-text);border:1px solid var(--yh-line);border-radius:var(--yh-radius)}
+.buzon::backdrop{background:#000a}
+.buzon h2{margin:0 0 4px;font-size:24px}
+.buzon p{font-size:13px;color:var(--yh-soft);margin:0 0 14px}
+.buzon label{display:block;font-size:13px;margin-bottom:10px;color:var(--yh-soft)}
+:root:root:root .buzon input:not([type=checkbox]),:root:root:root .buzon select,:root:root:root .buzon textarea{display:block;width:100%;box-sizing:border-box;margin-top:4px;padding:10px 12px;background:var(--yh-raised);color:var(--yh-text);border:1px solid var(--yh-line);border-radius:12px;font:inherit;font-size:15px}
+.buzon .acepto{display:flex;gap:8px;align-items:flex-start}
+.buzon .trampa{position:absolute;left:-9999px}
+.buzon .botones{display:flex;gap:10px;justify-content:flex-end;margin-top:8px}
+:root:root:root .buzon button{border-radius:999px;padding:10px 20px}
+:root:root:root .buzon button[type=submit]{background:var(--yh-accent);color:var(--yh-on-accent);border-color:var(--yh-accent)}
