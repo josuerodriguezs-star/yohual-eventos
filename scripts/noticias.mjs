@@ -7,7 +7,7 @@ const norm = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase
 const PREMIO = /(premi|galardon|reconocimiento|certamen|concurso|ganador|\bgan(a|an|o|aron)\b|primer lugar|distincion|medalla|\baward|\bwins?\b|\bwinner|\bprize|vincitor|vince|riconoscimento)/;
 const EDU = /(innovacion educativa|educativ|educacion|aprendizaje|ensenanza|docen|pedagog|edtech|education|learning|teaching|didattic|istruzione)/;
 export const esLogro = t => PREMIO.test(norm(t)) && EDU.test(norm(t));
-const limpia = s => s.replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
+const limpia = s => s.replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&nbsp;/g, ' ').replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/\s+/g, ' ').trim();
 const esLinkedIn = u => /(^|\.)(linkedin\.com|lnkd\.in)$/.test(new URL(u).hostname);
 
 export function extraerNoticias(html, base) {

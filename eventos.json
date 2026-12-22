@@ -278,6 +278,168 @@
    "events": [],
    "categories": [],
    "highlights": []
+  },
+  {
+   "id": 11,
+   "name": "1er Congreso de Bioética CEM",
+   "region": "Anáhuac Mayab",
+   "frequency": "Congreso",
+   "focus": "Bioética y pastoral de la salud",
+   "prize": "$3,500 MXN hasta el 17 de enero; después $4,500 MXN",
+   "winners": "Ver convocatoria",
+   "publication": "",
+   "url": "https://anahuacmayab.typeform.com/bioetica",
+   "linkLabel": "Inscribirme",
+   "status": "Abierta",
+   "color": "#8a5cd6",
+   "verified": "2026-12-22",
+   "events": [
+    {
+     "date": "2027-01-17",
+     "label": "Fin de cuota anticipada",
+     "kind": "Cierre"
+    },
+    {
+     "date": "2027-02-24",
+     "label": "Fin de inscripción ordinaria",
+     "kind": "Cierre"
+    },
+    {
+     "date": "2027-03-04",
+     "label": "Congreso",
+     "kind": "Premiación",
+     "end": "2027-03-07"
+    }
+   ],
+   "categories": [],
+   "highlights": []
+  },
+  {
+   "id": 12,
+   "name": "Carrera 10K Anáhuac Mayab",
+   "region": "Anáhuac Mayab",
+   "frequency": "Carrera",
+   "focus": "10K, 5K y carreras infantiles",
+   "prize": "Ver página de inscripción",
+   "winners": "Comunidad y público general",
+   "publication": "",
+   "url": "https://vivedeporte.mx/evento_1148",
+   "linkLabel": "Inscribirme",
+   "status": "Abierta",
+   "color": "#e07a2f",
+   "verified": "2026-12-22",
+   "events": [
+    {
+     "date": "2027-01-30",
+     "label": "Carreras infantiles",
+     "kind": "Premiación"
+    },
+    {
+     "date": "2027-01-31",
+     "label": "10K y 5K",
+     "kind": "Premiación"
+    }
+   ],
+   "categories": [],
+   "highlights": []
+  },
+  {
+   "id": 13,
+   "name": "Cátedra Prima: «Bienvenidos a mi mesa»",
+   "region": "Anáhuac Mayab",
+   "frequency": "Presentación de libro",
+   "focus": "Gastronomía",
+   "prize": "Entrada libre",
+   "winners": "Ver página",
+   "publication": "",
+   "url": "https://merida.anahuac.mx/eventos/catedra-gastronomia-libro",
+   "linkLabel": "Registrarme",
+   "status": "Abierta",
+   "color": "#c9497a",
+   "verified": "2026-12-22",
+   "events": [
+    {
+     "date": "2027-01-14",
+     "label": "Presentación",
+     "kind": "Premiación"
+    }
+   ],
+   "categories": [],
+   "highlights": []
+  },
+  {
+   "id": 14,
+   "name": "VI Semana Internacional del Libro",
+   "region": "Anáhuac Mayab",
+   "frequency": "Semana cultural",
+   "focus": "Libro y lectura",
+   "prize": "Ver página",
+   "winners": "Ver página",
+   "publication": "",
+   "url": "https://merida.anahuac.mx/eventos/internacional-libro",
+   "linkLabel": "Registrarme",
+   "status": "Abierta",
+   "color": "#3b82c4",
+   "verified": "2026-12-22",
+   "events": [
+    {
+     "date": "2027-04-21",
+     "label": "Semana del Libro",
+     "kind": "Premiación",
+     "end": "2027-04-23"
+    }
+   ],
+   "categories": [],
+   "highlights": []
+  },
+  {
+   "id": 15,
+   "name": "25 años de Medicina Finis Terrae",
+   "region": "Finis Terrae",
+   "frequency": "Encuentro de egresados",
+   "focus": "Medicina",
+   "prize": "Ver página",
+   "winners": "Egresados de Medicina",
+   "publication": "",
+   "url": "https://finis.cl/agenda/alumni/25anosmedicinafinisterrae/",
+   "linkLabel": "Inscribirme",
+   "status": "Abierta",
+   "color": "#b4453c",
+   "verified": "2026-12-22",
+   "events": [
+    {
+     "date": "2027-01-06",
+     "label": "Encuentro, 18:30 h de Chile",
+     "kind": "Premiación"
+    }
+   ],
+   "categories": [],
+   "highlights": []
+  },
+  {
+   "id": 16,
+   "name": "Actividades de formación docente · enero 2027",
+   "region": "Finis Terrae",
+   "frequency": "Formación",
+   "focus": "Formación docente",
+   "prize": "Ver página",
+   "winners": "Dirigido al parecer a docentes de la universidad",
+   "publication": "",
+   "url": "https://finis.cl/agenda/centro-de-innovacion-docente/actividades-de-formacion-docente-enero-2027/",
+   "linkLabel": "Ver e inscribirme",
+   "status": "Abierta",
+   "color": "#2f8f8a",
+   "verified": "2026-12-22",
+   "events": [
+    {
+     "date": "2027-01-04",
+     "label": "Sesiones",
+     "kind": "Premiación",
+     "end": "2027-01-14"
+    }
+   ],
+   "categories": [],
+   "highlights": []
   }
  ]
 }

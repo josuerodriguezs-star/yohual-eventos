@@ -17,7 +17,7 @@
  },
  {
   "universidad": "Universidad Anáhuac Oaxaca",
-  "url": "https://www.anahuac.mx/oaxaca/noticias"
+  "url": "https://www.anahuac.mx/oaxaca/"
  },
  {
   "universidad": "Universidad Anáhuac Puebla",
@@ -29,11 +29,11 @@
  },
  {
   "universidad": "IEST Anáhuac",
-  "url": "https://iest.anahuac.mx/noticias"
+  "url": "https://www.anahuac.mx/iest/noticias"
  },
  {
   "universidad": "Anáhuac Online",
-  "url": "https://www.anahuac.mx/online/noticias"
+  "url": "https://online.anahuac.mx/contenidos-educativos/"
  },
  {
   "universidad": "Instituto Juan Pablo II México",
@@ -52,12 +52,8 @@
   "url": "https://divinemercy.edu/news/"
  },
  {
-  "universidad": "Università Europea di Roma",
-  "url": "https://www.uer.it/news/"
- },
- {
   "universidad": "Ateneo Pontificio Regina Apostolorum",
-  "url": "https://www.upra.org/es/noticias/"
+  "url": "https://www.upra.org/comunicazione/news/"
  },
  {
   "universidad": "RIU",

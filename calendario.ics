@@ -250,6 +250,133 @@ URL:https://www.anahuac.mx/mexico/eventos
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:11-0-2027-01-17@eventos.yohual.com
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:1er Congreso de Bioética CEM · Cierre
+DESCRIPTION:Fin de cuota anticipada\nhttps://anahuacmayab.typeform.com/bio
+ etica
+URL:https://anahuacmayab.typeform.com/bioetica
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1er Congreso de Bioética CEM: cierre en 14 día(s)
+TRIGGER:-P13DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1er Congreso de Bioética CEM: cierre en 7 día(s)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1er Congreso de Bioética CEM: cierre en 1 día(s)
+TRIGGER:-P0DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:11-1-2027-02-24@eventos.yohual.com
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:1er Congreso de Bioética CEM · Cierre
+DESCRIPTION:Fin de inscripción ordinaria\nhttps://anahuacmayab.typeform.co
+ m/bioetica
+URL:https://anahuacmayab.typeform.com/bioetica
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1er Congreso de Bioética CEM: cierre en 14 día(s)
+TRIGGER:-P13DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1er Congreso de Bioética CEM: cierre en 7 día(s)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:1er Congreso de Bioética CEM: cierre en 1 día(s)
+TRIGGER:-P0DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:11-2-2027-03-04@eventos.yohual.com
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270308
+SUMMARY:1er Congreso de Bioética CEM · Premiación
+DESCRIPTION:Congreso\nhttps://anahuacmayab.typeform.com/bioetica
+URL:https://anahuacmayab.typeform.com/bioetica
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:12-0-2027-01-30@eventos.yohual.com
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Carrera 10K Anáhuac Mayab · Premiación
+DESCRIPTION:Carreras infantiles\nhttps://vivedeporte.mx/evento_1148
+URL:https://vivedeporte.mx/evento_1148
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:12-1-2027-01-31@eventos.yohual.com
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Carrera 10K Anáhuac Mayab · Premiación
+DESCRIPTION:10K y 5K\nhttps://vivedeporte.mx/evento_1148
+URL:https://vivedeporte.mx/evento_1148
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:13-0-2027-01-14@eventos.yohual.com
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Cátedra Prima: «Bienvenidos a mi mesa» · Premiación
+DESCRIPTION:Presentación\nhttps://merida.anahuac.mx/eventos/catedra-gastro
+ nomia-libro
+URL:https://merida.anahuac.mx/eventos/catedra-gastronomia-libro
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:14-0-2027-04-21@eventos.yohual.com
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270424
+SUMMARY:VI Semana Internacional del Libro · Premiación
+DESCRIPTION:Semana del Libro\nhttps://merida.anahuac.mx/eventos/internacio
+ nal-libro
+URL:https://merida.anahuac.mx/eventos/internacional-libro
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:15-0-2027-01-06@eventos.yohual.com
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:25 años de Medicina Finis Terrae · Premiación
+DESCRIPTION:Encuentro\, 18:30 h de Chile\nhttps://finis.cl/agenda/alumni/2
+ 5anosmedicinafinisterrae/
+URL:https://finis.cl/agenda/alumni/25anosmedicinafinisterrae/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:16-0-2027-01-04@eventos.yohual.com
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270115
+SUMMARY:Actividades de formación docente · enero 2027 · Premiación
+DESCRIPTION:Sesiones\nhttps://finis.cl/agenda/centro-de-innovacion-docente
+ /actividades-de-formacion-docente-enero-2027/
+URL:https://finis.cl/agenda/centro-de-innovacion-docente/actividades-de-fo
+ rmacion-docente-enero-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:revision-mensual@eventos.yohual.com
 DTSTAMP:20261221T120000Z
 DTSTART;VALUE=DATE:20270101

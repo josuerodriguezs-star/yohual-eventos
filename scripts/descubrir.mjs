@@ -2,8 +2,8 @@
 // No publica nada: deja candidatos en candidatos.json y te avisa por correo.
 import fs from 'node:fs';
 const CLAVE = /(evento|event[oi]?s?\/|agenda\/|congreso|congress|convegno|simposi|symposi|jornada|seminari|foro|conference|coloquio)/i;
-const SOBRA = /(\/(categoria|category|tag|page|mes|month|lista|list)\/|\/(eventos|events|eventi|agenda)\/?$|\.(jpe?g|png|webp|svg|css|js)(\?|$)|^mailto:|facebook|instagram|twitter|linkedin)/i;
-const limpia = s => s.replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
+const SOBRA = /(-pagina-|eventos-admisiones|\/agenda\/hoy|\/(categoria|category|tag|page|mes|month|lista|list)\/|\/(eventos|events|eventi|agenda)\/?$|\.(jpe?g|png|webp|svg|css|js)(\?|$)|^mailto:|facebook|instagram|twitter|linkedin)/i;
+const limpia = s => s.replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&nbsp;/g, ' ').replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/\s+/g, ' ').trim();
 
 export function extraerEventos(html, base) {
   const out = new Map();
