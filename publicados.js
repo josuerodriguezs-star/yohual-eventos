@@ -11,5 +11,5 @@
         nodo('img', { src: capturas[p.liga].img, alt: 'Vista previa: ' + p.titulo, loading: 'lazy' }))] : []),
     nodo('div', {}, nodo('small', { textContent: `${p.universidad} · ${p.fecha}` }), nodo('h3', { textContent: p.titulo }), nodo('p', { textContent: p.texto }),
       ...(/^https:/.test(p.liga) ? [nodo('a', { href: p.liga, textContent: 'Leer la fuente ↗', target: '_blank', rel: 'noopener noreferrer' })] : []))));
-  pie.before(nodo('section', { className: 'logros', id: 'reconocimientos' }, nodo('h2', { textContent: 'Reconocimientos y participaciones' }), nodo('div', { className: 'rejilla' }, ...tarjetas)));
+  (document.querySelector('.tools') || pie).before(nodo('section', { className: 'logros', id: 'reconocimientos' }, nodo('h2', { textContent: 'Reconocimientos y participaciones' }), nodo('div', { className: 'rejilla' }, ...tarjetas)));
 })();
