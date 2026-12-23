@@ -108,3 +108,13 @@
 .logros p{margin:0 0 10px;font-size:14px;color:var(--yh-soft)}
 .logros article>a img{aspect-ratio:4/3;object-fit:cover;object-position:center 75%}
 .wrap .logros{margin:0 auto 32px;padding:0}
+
+/* Explicaciones de cada área */
+html{scroll-behavior:smooth}
+.explica{margin:40px auto 20px;max-width:720px;text-align:center}
+.explica h2{font-size:28px;margin:0 0 8px}
+.explica p,.logros .intro{font-size:15px;color:var(--yh-soft)}
+.logros .intro{max-width:720px;margin:-8px 0 20px}
+.casa{max-width:1400px;margin:22px auto 0;padding-top:18px;border-top:1px solid var(--yh-line);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
+.casa p{margin:0}
+:root:root:root .casa a{border:1px solid var(--yh-accent);border-radius:999px;padding:10px 18px;font-size:14px;font-weight:600;text-decoration:none}

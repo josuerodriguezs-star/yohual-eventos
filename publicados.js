@@ -11,5 +11,6 @@
         nodo('img', { src: capturas[p.liga].img, alt: 'Vista previa: ' + p.titulo, loading: 'lazy' }))] : []),
     nodo('div', {}, nodo('small', { textContent: `${p.universidad} · ${p.fecha}` }), nodo('h3', { textContent: p.titulo }), nodo('p', { textContent: p.texto }),
       ...(/^https:/.test(p.liga) ? [nodo('a', { href: p.liga, textContent: 'Leer la fuente ↗', target: '_blank', rel: 'noopener noreferrer' })] : []))));
-  (document.querySelector('.tools') || pie).before(nodo('section', { className: 'logros', id: 'reconocimientos' }, nodo('h2', { textContent: 'Reconocimientos y participaciones' }), nodo('div', { className: 'rejilla' }, ...tarjetas)));
+  (document.querySelector('#agenda') || pie).before(nodo('section', { className: 'logros', id: 'reconocimientos' }, nodo('h2', { textContent: 'Reconocimientos y participaciones' }), nodo('p', { className: 'intro' }, 'Aquí se reúnen los logros y participaciones de personas de la red. Este espacio es para ti. Si quieres que aparezca tu logro o tu evento, escribe al desarrollador. Cada solicitud se revisa antes de publicarse. ',
+    nodo('a', { href: '#contacto', textContent: 'Escribir al desarrollador ↓' })), nodo('div', { className: 'rejilla' }, ...tarjetas)));
 })();
