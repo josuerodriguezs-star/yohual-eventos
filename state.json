@@ -42,13 +42,15 @@
    "since": "2026-12-22"
   },
   "https://www.ufv.es/viii-congreso-razon-abierta/": {
-   "hash": "e97d94a6ce07968c7b466971eae2c189552545c6acd1e24221bc5250a45f8167",
+   "hash": "5fbcf56c8d912961065faaf923317d2c70d673139409f6a9630cb6678faf241c",
    "fechas": [
     "10 de marzo de 2027",
     "14 de junio",
     "15 de junio",
     "16 de junio",
     "16 junio 2027",
+    "19/01/2027",
+    "20 de enero",
     "26 de marzo",
     "26 de marzo de 2027",
     "26/03/2027",
@@ -57,24 +59,28 @@
    "estados": [
     "abierta"
    ],
-   "since": "2026-12-22"
+   "since": "2026-12-23"
   },
   "https://www.ufv.es/ix-congreso-internacional-imagen-y-reconocimiento-imagenes-de-salvacion/": {
-   "hash": "f5d9b55ef007659e52d6a8b0923b245f8aafaf6daecc609b86f2d05ae91fd87b",
+   "hash": "dde7a3f2d17f9a15e2667724536d3558cc73d3ab5df618daadc8e57a10e12893",
    "fechas": [
+    "19/01/2027",
     "20 de diciembre de 2026",
+    "20 de enero",
     "5 de marzo de 2027"
    ],
    "estados": [
     "abierta"
    ],
-   "since": "2026-12-22"
+   "since": "2026-12-23"
   },
   "https://www.ufv.es/evento-jornada-de-puertas-abiertas/": {
-   "hash": "f759a8a40e7a62df1562e88a5609eba1a0d73b7b3e4864e2cbeb13c92444c054",
-   "fechas": [],
+   "hash": "25723b97885ac83d9479845c063da261426f9397e8540276ff5eb4daade543aa",
+   "fechas": [
+    "19/01/2027"
+   ],
    "estados": [],
-   "since": "2026-12-22"
+   "since": "2026-12-23"
   },
   "https://www.upra.org/es/corsi/programma/christianity-and-culture/": {
    "hash": "a4c1ed8ecc3fdf56b05f3a46356989ad1a801c9a0275509bd5dcefa31bb6c5b3",
@@ -87,7 +93,7 @@
    "since": "2026-12-22"
   },
   "https://finis.cl/agenda/facultad-de-educacion-y-ciencias-sociales/congreso-evidencias-para-el-aula-epa-2027/": {
-   "hash": "7cffd1be24303465ad25eff1cf9def962e85e3eb145a8d096d3279f470903d8e",
+   "hash": "f7a8cb082950537144fc297e11ebcb56931e586633031d4729f4ee0676f44eeb",
    "fechas": [
     "1 noviembre 2026",
     "10 de noviembre de 2027",
@@ -96,15 +102,13 @@
     "15 mayo 2027",
     "29 de octubre",
     "9 de noviembre de 2027",
-    "dic 14",
-    "diciembre 14, 2026",
     "ene 4",
     "enero 4, 2027"
    ],
    "estados": [
     "cierre"
    ],
-   "since": "2026-12-22"
+   "since": "2026-12-23"
   },
   "https://www.anahuac.mx/veracruz/evento/save-the-date-munav-2027": {
    "hash": "2663d99f1c99551712c97829290d4bc5cee9f8bb2e3c85268fef8543a5eb9c78",
@@ -211,14 +215,14 @@
   "https://www.upra.org/es/corsi/programma/christianity-and-culture/": 0,
   "https://finis.cl/agenda/facultad-de-educacion-y-ciencias-sociales/congreso-evidencias-para-el-aula-epa-2027/": 0,
   "https://www.anahuac.mx/veracruz/evento/save-the-date-munav-2027": 0,
-  "https://familia.anahuac.mx/visiting-professor-2027/": 4,
+  "https://familia.anahuac.mx/visiting-professor-2027/": 5,
   "https://www.anahuac.mx/mexico/eventos": 0,
   "https://cancun.anahuac.mx/conpeht-2027": 0,
   "https://anahuacmayab.typeform.com/bioetica": 0,
   "https://vivedeporte.mx/evento_1148": 0,
   "https://merida.anahuac.mx/eventos/catedra-gastronomia-libro": 0,
   "https://merida.anahuac.mx/eventos/internacional-libro": 0,
-  "https://finis.cl/agenda/alumni/25anosmedicinafinisterrae/": 2,
+  "https://finis.cl/agenda/alumni/25anosmedicinafinisterrae/": 3,
   "https://finis.cl/agenda/centro-de-innovacion-docente/actividades-de-formacion-docente-enero-2027/": 0
  }
 }
