@@ -111,15 +111,14 @@
    "since": "2026-12-23"
   },
   "https://www.anahuac.mx/veracruz/evento/save-the-date-munav-2027": {
-   "hash": "2663d99f1c99551712c97829290d4bc5cee9f8bb2e3c85268fef8543a5eb9c78",
+   "hash": "82cb8ad5b9cad513ce443cdba8aebd4630cad5dd5724b9a2aaa2c5db936300b0",
    "fechas": [
     "15 nov 2026",
     "18 de marzo",
-    "19 de marzo",
-    "23 oct 2026"
+    "19 de marzo"
    ],
    "estados": [],
-   "since": "2026-12-22"
+   "since": "2026-12-27"
   },
   "https://www.anahuac.mx/mexico/eventos": {
    "hash": "965931900899d18657d29f32ce448a2303a9d602d66b1cc71ba8c602263b2542",
@@ -221,14 +220,14 @@
   "https://www.upra.org/es/corsi/programma/christianity-and-culture/": 0,
   "https://finis.cl/agenda/facultad-de-educacion-y-ciencias-sociales/congreso-evidencias-para-el-aula-epa-2027/": 0,
   "https://www.anahuac.mx/veracruz/evento/save-the-date-munav-2027": 0,
-  "https://familia.anahuac.mx/visiting-professor-2027/": 0,
+  "https://familia.anahuac.mx/visiting-professor-2027/": 1,
   "https://www.anahuac.mx/mexico/eventos": 0,
   "https://cancun.anahuac.mx/conpeht-2027": 0,
   "https://anahuacmayab.typeform.com/bioetica": 0,
   "https://vivedeporte.mx/evento_1148": 0,
   "https://merida.anahuac.mx/eventos/catedra-gastronomia-libro": 0,
   "https://merida.anahuac.mx/eventos/internacional-libro": 0,
-  "https://finis.cl/agenda/alumni/25anosmedicinafinisterrae/": 6,
+  "https://finis.cl/agenda/alumni/25anosmedicinafinisterrae/": 7,
   "https://finis.cl/agenda/centro-de-innovacion-docente/actividades-de-formacion-docente-enero-2027/": 0
  }
 }
