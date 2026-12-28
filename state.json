@@ -184,7 +184,7 @@
    "since": "2026-12-22"
   },
   "https://finis.cl/agenda/centro-de-innovacion-docente/actividades-de-formacion-docente-enero-2027/": {
-   "hash": "d9f425ec4d7f1fea83ac4e11f01e1a4b382cbb39f2dfe40c174e5f9873f36b70",
+   "hash": "cc5cc912ef245ce323ae27e6eab62ad763161a498683e5a3faa4ac9b3b2f1936",
    "fechas": [
     "04 de enero",
     "05 de enero",
@@ -197,10 +197,12 @@
     "14 de diciembre",
     "14 de enero",
     "4 de enero de 2027",
-    "4 de febrero de 2027"
+    "4 de febrero de 2027",
+    "ene 14",
+    "enero 14, 2027"
    ],
    "estados": [],
-   "since": "2026-12-22"
+   "since": "2026-12-28"
   },
   "https://familia.anahuac.mx/visiting-professor-2027/": {
    "hash": "f759a8a40e7a62df1562e88a5609eba1a0d73b7b3e4864e2cbeb13c92444c054",
@@ -220,14 +222,14 @@
   "https://www.upra.org/es/corsi/programma/christianity-and-culture/": 0,
   "https://finis.cl/agenda/facultad-de-educacion-y-ciencias-sociales/congreso-evidencias-para-el-aula-epa-2027/": 0,
   "https://www.anahuac.mx/veracruz/evento/save-the-date-munav-2027": 0,
-  "https://familia.anahuac.mx/visiting-professor-2027/": 1,
+  "https://familia.anahuac.mx/visiting-professor-2027/": 2,
   "https://www.anahuac.mx/mexico/eventos": 0,
   "https://cancun.anahuac.mx/conpeht-2027": 0,
   "https://anahuacmayab.typeform.com/bioetica": 0,
   "https://vivedeporte.mx/evento_1148": 0,
   "https://merida.anahuac.mx/eventos/catedra-gastronomia-libro": 0,
   "https://merida.anahuac.mx/eventos/internacional-libro": 0,
-  "https://finis.cl/agenda/alumni/25anosmedicinafinisterrae/": 7,
+  "https://finis.cl/agenda/alumni/25anosmedicinafinisterrae/": 8,
   "https://finis.cl/agenda/centro-de-innovacion-docente/actividades-de-formacion-docente-enero-2027/": 0
  }
 }
